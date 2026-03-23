@@ -1,0 +1,39 @@
+<svg width="560" height="130" viewBox="0 0 560 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="burstGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8F5FF"/>
+      <stop offset="100%" stop-color="#D4C6F0"/>
+    </linearGradient>
+    <linearGradient id="burstTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="45%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <!-- Starburst icon -->
+  <g transform="translate(52, 65)">
+    <line x1="0" y1="-38" x2="0" y2="-22" stroke="url(#burstGrad)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="22" x2="0" y2="38" stroke="url(#burstGrad)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-38" y1="0" x2="-22" y2="0" stroke="url(#burstGrad)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="22" y1="0" x2="38" y2="0" stroke="url(#burstGrad)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-27" y1="-27" x2="-16" y2="-16" stroke="url(#burstGrad)" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="16" y1="-16" x2="27" y2="-27" stroke="url(#burstGrad)" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-27" y1="27" x2="-16" y2="16" stroke="url(#burstGrad)" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="16" y1="16" x2="27" y2="27" stroke="url(#burstGrad)" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-15" y1="-35" x2="-8" y2="-22" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="15" y1="-35" x2="8" y2="-22" stroke="#F97316" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="-35" y1="-15" x2="-22" y2="-8" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="35" y1="15" x2="22" y2="8" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="0" cy="0" r="10" fill="url(#burstGrad)"/>
+    <circle cx="0" cy="0" r="5" fill="#F8F5FF" opacity="0.9"/>
+  </g>
+  <!-- Text -->
+  <text x="100" y="82" font-family="Sora, sans-serif" font-size="56" font-weight="800">
+    <tspan fill="#F8F5FF">GOOD</tspan><tspan fill="url(#burstTextGrad)">BURST</tspan>
+  </text>
+</svg>
